@@ -1,0 +1,14 @@
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<title>
+    {{ filled($title ?? null) ? $title.' - '.config('app.name') : config('app.name') }}
+</title>
+
+<link rel="icon" href="{{ asset('drjs-haute-matsiatra.png') }}" type="image/png">
+<link rel="apple-touch-icon" href="{{ asset('drjs-haute-matsiatra.png') }}">
+
+<meta name="theme-color" content="#0F172A">
+
+@vite(['resources/css/app.css', 'resources/js/app.js'])
+@fluxAppearance
